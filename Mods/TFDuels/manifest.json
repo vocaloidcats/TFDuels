@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "TFDuels",
-  "version": "1.17.3",
+  "version": "1.17.4",
   "description": "Vampire duel ladder: 1v1 on 12 floating arenas. Damage you deal heals you.",
   "target": "discovery-12.01-1439418",
   "mounts": [
@@ -370,7 +370,8 @@
     "Script/TFDuelsReticle.as",
     "Script/TFDuelsSets.as",
     "Script/TFDuelsSpawnFx.as",
-    "Script/TFDuelsVampire.as"
+    "Script/TFDuelsVampire.as",
+    "Script/TFDuelsVoices.as"
   ],
   "matchPresets": "match_presets.json",
   "containers": [
@@ -388,13 +389,13 @@
     },
     {
       "path": "Content/Paks/TFDuels_P.ucas",
-      "bytes": 15035844,
-      "sha256": "9ab627da847e0dfe3ff2144d408d82097f1c6e2dc621d789051866e853e9c4a0"
+      "bytes": 15037177,
+      "sha256": "7c0bf7903dd977789d2c093d2354a23023a6322c07e74d36d111cfdd7cca1383"
     },
     {
       "path": "Content/Paks/TFDuels_P.utoc",
       "bytes": 7456,
-      "sha256": "12a27e4c668f2bbdf0bf292954c342cd4cb98a3fe6600aea6605c0d09d3adf6e"
+      "sha256": "0e12e1d27a9b114099c22be89996096822502f9f25e03b41136d1fb19affda55"
     },
     {
       "path": "Script/TFDuelsBars.as",
@@ -453,8 +454,8 @@
     },
     {
       "path": "Script/TFDuelsLooks.as",
-      "bytes": 22806,
-      "sha256": "16b38c945070f2f4e50bfa05406372869039dada4599be4663792b2beab45c4d"
+      "bytes": 22871,
+      "sha256": "b7430454e5558a64be21aa783bfd2274924cb1b6e58caa7e2978ecfc0078af0e"
     },
     {
       "path": "Script/TFDuelsMap.as",
@@ -468,8 +469,8 @@
     },
     {
       "path": "Script/TFDuelsMenu.as",
-      "bytes": 38381,
-      "sha256": "79df12aabed25d6b1659de38dd3f78b0b959036547e8d028fa0a27f39f62c8cc"
+      "bytes": 38765,
+      "sha256": "8d65b19315ce104f1002cfd3ca5f489e2e16c0b41013eab530469c00d50f0b1e"
     },
     {
       "path": "Script/TFDuelsMods.as",
@@ -505,6 +506,11 @@
       "path": "Script/TFDuelsVampire.as",
       "bytes": 1931,
       "sha256": "5ebf5d176ecbfc699e9eebf49fee46eb81f7c38e9089088cc2ca09ba7c1247fe"
+    },
+    {
+      "path": "Script/TFDuelsVoices.as",
+      "bytes": 2227,
+      "sha256": "aa97e7af3be85bc6ea9115f1562a917183656f1a075dc09c6fa8ba5b0406ef25"
     },
     {
       "path": "match_presets.json",

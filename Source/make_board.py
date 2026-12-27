@@ -85,6 +85,6 @@ mods=col("Page4",[*heading("Mods","ROUND MODIFIERS","One round in five gets one 
     *[row(f"ModRow{r}",[mod(r*2),mod(r*2+1)],below(6)) for r in range(6)],
     row("ModsBottom",[button("Surprise","SURPRISE ME",pad(18,11),hs(0,pad(0,0,6,0)),style="SA16"),button("Clear","CLEAR ALL",pad(18,11),hs(0,pad(0,0,16,0)),style="SA16"),text("ModsPairs","SO16","W75","Against the bot, every round gets one of your picks.",slot=hs(1))],below(12,8)),
     option(6,*LENGTH,0),big("Ready","PRESS WHEN READY",12),text("ReadyNote","SO16","W75","","Center",below(0,14))])
-out("WBP_Menu",menu("TFDUELS",[(0,"WEAPONS"),(4,"MODIFIERS"),(1,"BOT"),(2,"PLAYERS"),(3,"STATS")],[weapons,bot,col("Page2",people),stats,mods]))
+out("WBP_Menu",menu("TFDUELS",[(0,"WEAPONS"),(4,"MODIFIERS"),(1,"BOT"),(2,"PLAYERS"),(3,"STATS")],[weapons,bot,col("Page2",people),stats,mods],extra=[button("Voices","COMMENTATORS: MUTED",pad(14,10),hs(0,pad(0,0,10,0)),style="SA16")]))
 if __name__=="__main__":
     finish("TFDuels"); print("made,",len(guns),"guns")

@@ -1,4 +1,4 @@
-# TFDuels 1.17.3
+# TFDuels 1.17.4
 
 Vampire 1v1 duels for Project Rediscovered 1.6.6 (`discovery-12.01-1439418`).
 
@@ -188,6 +188,9 @@ and Grappling Hook for Light.
 
 **MODIFIERS**: the round modifiers you would like to see, see section 9.
 
+**COMMENTATORS**, at the top on every page: turns the voices that talk about your kills on or off.
+It only counts for you and is remembered.
+
 Changes to your guns and modifiers count from the next round.
 
 ## 9. Round modifiers
@@ -325,7 +328,7 @@ without it.
 
 The server log is `Discovery\Binaries\Win64\rd-server.log`. Near the top it should say:
 
-    mounted TFDuels 1.17.3 (sandboxed)
+    mounted TFDuels 1.17.4 (sandboxed)
     mounted TFDuelsSights 1.1.1 (trusted-unsigned)
 
 A warning about "trusting unsigned capabilities.json" is normal. When a player gets a gun there is a

@@ -126,6 +126,7 @@ class UTFDuelsMenuSubsystem : UScriptWorldSubsystem
             FString Text;
             if (RD_ModStorage::ReadText("settings.txt", Text))
                 TFDuelsGuns::Read(Text, Settings);
+            TFDuelsVoices::Load();
         }
         SendIn -= DeltaTime;
         if (!bSend || SendIn > 0.0f)
@@ -525,6 +526,7 @@ class UTFDuelsMenuSubsystem : UScriptWorldSubsystem
             for (int32 Index = 0; Index < 5; Index++)
                 AddButton("Tab" + Menu.Number(Index));
             AddButton("Close");
+            AddButton("Voices");
             for (int32 Index = 0; Index < 6; Index++)
                 AddButton("Preset" + Menu.Number(Index));
             for (int32 Index = 0; Index < 3; Index++)
@@ -647,6 +649,12 @@ class UTFDuelsMenuSubsystem : UScriptWorldSubsystem
             Close(Local);
             return;
         }
+        if (Name == "Voices")
+        {
+            TFDuelsVoices::Switch(Local);
+            bRedraw = true;
+            return;
+        }
         if (Name == "Fight")
         {
             // The settings have to be there first.
@@ -747,6 +755,9 @@ class UTFDuelsMenuSubsystem : UScriptWorldSubsystem
             Menu.ShowArea("Page" + Menu.Number(Index), Page == Index);
         }
         Menu.ShowPlain("Close", Over("Close"));
+        bool bMuted = TFDuelsVoices::State().bMuted;
+        Menu.Put("VoicesText", bMuted ? "COMMENTATORS: MUTED" : "COMMENTATORS: ON");
+        ShowChoice("Voices", bMuted);
         if (Page == 0)
             DrawWeapons();
         else if (Page == 1)
