@@ -1,0 +1,7 @@
+{
+  "kind": "texture",
+  "package": "/TFDuels/Textures/T_DevFloor",
+  "source": "T_DevFloor.png",
+  "srgb": true,
+  "generateMips": true
+}

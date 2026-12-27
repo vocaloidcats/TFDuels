@@ -1,0 +1,10 @@
+{
+  "kind": "staticMesh",
+  "package": "/TFDuels/Meshes/SM_BlockSides",
+  "source": "block_sides.glb",
+  "scale": 100.0,
+  "collision": "box",
+  "materials": [
+    "/TFDuels/Materials/MI_DevWall.MI_DevWall"
+  ]
+}

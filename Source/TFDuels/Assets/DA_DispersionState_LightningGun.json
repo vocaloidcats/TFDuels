@@ -1,0 +1,43 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_DispersionState_LightningGun",
+  "class": "/Script/Angelscript.DispersionStateDataAsset",
+  "properties": {
+    "Settings": {
+      "Crouching": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "CrouchMoving": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "Standing": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "StandMoving": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "Sprinting": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "Uncontrollable": {
+        "FireDispersionMultiplier": 0.0,
+        "Dispersion": 0.0,
+        "ZoomDispersionMultiplier": 0.0
+      },
+      "FireDispersionMax": 0.0,
+      "MaxDispersion": 0.0,
+      "MinDispersion": 0.0,
+      "DispersionPopMax": 0.0
+    }
+  }
+}

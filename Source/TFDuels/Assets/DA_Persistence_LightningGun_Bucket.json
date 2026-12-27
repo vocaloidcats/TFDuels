@@ -1,0 +1,5 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_Persistence_LightningGun_Bucket",
+  "class": "/Script/Angelscript.PersistenceDataAsset"
+}

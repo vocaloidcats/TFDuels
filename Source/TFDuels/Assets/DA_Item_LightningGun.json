@@ -1,0 +1,27 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_Item_LightningGun",
+  "class": "/Script/Angelscript.DiscoveryItemDataAsset",
+  "properties": {
+    "ItemClass": "/Script/Angelscript.WeaponItem",
+    "ItemClassPendulum": "/Script/Angelscript.WeaponItemPendulum",
+    "ItemProperties": {
+      "$object": "/Game/Discovery/Items/Firearms/SMGs/SMG_Medium_01/DA_WeaponProperties_SMG_Medium_01.DA_WeaponProperties_SMG_Medium_01",
+      "class": "/Script/Angelscript.WeaponItemPropertiesDataAsset"
+    },
+    "ItemPropertiesPendulum": {
+      "$object": "/TFDuels/Lightning/DA_WeaponPendulumProperties_LightningGun.DA_WeaponPendulumProperties_LightningGun",
+      "class": "/Script/Angelscript.WeaponPendulumPropertiesDataAsset"
+    },
+    "ItemCategory": "RangedWeapon",
+    "UsebleByArchetypes": [
+      "EArchetypeSize::Light",
+      "EArchetypeSize::Medium",
+      "EArchetypeSize::Heavy"
+    ],
+    "BucketPersistenceDataAsset": {
+      "$object": "/TFDuels/Lightning/DA_Persistence_LightningGun_Bucket.DA_Persistence_LightningGun_Bucket",
+      "class": "/Script/Angelscript.PersistenceDataAsset"
+    }
+  }
+}

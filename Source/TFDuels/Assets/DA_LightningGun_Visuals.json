@@ -1,0 +1,13 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_LightningGun_Visuals",
+  "class": "/Script/Angelscript.WeaponVisualsDataAsset",
+  "properties": {
+    "BasePartSkeletalMesh": {
+      "$object": "/TFDuels/Lightning/SK_LightningGun.SK_LightningGun",
+      "class": "/Script/Engine.SkeletalMesh"
+    },
+    "bAllowCharms": false,
+    "bRecievesDecals": false
+  }
+}

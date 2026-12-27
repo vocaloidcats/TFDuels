@@ -1,0 +1,7 @@
+{
+  "kind": "texture",
+  "package": "/TFDuels/Textures/T_DevWall",
+  "source": "T_DevWall.png",
+  "srgb": true,
+  "generateMips": true
+}

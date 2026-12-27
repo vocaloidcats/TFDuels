@@ -1,0 +1,13 @@
+{
+  "kind": "staticMesh",
+  "package": "/TFDuels/Meshes/SM_Line",
+  "source": "line.glb",
+  "scale": 100.0,
+  "collision": "none",
+  "materials": [
+    {
+      "$object": "/TFDuels/Materials/M_Line.M_Line",
+      "class": "/Script/Engine.Material"
+    }
+  ]
+}

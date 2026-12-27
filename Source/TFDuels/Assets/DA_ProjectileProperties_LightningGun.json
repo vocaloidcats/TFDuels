@@ -1,0 +1,38 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_ProjectileProperties_LightningGun",
+  "class": "/Script/Angelscript.HitScanProjectilePropertiesDataAsset",
+  "properties": {
+    "MaxTravelDistance": 2500.0,
+    "HitscanTravelDistance": 2500.0,
+    "BallisticProjectileBehaviour": {
+      "$class": "/Script/Angelscript.BallisticMovementHitscanLineBehaviour"
+    },
+    "DamageFalloff": {
+      "$object": "/TFDuels/Lightning/DA_DamageFalloff_LightningGun.DA_DamageFalloff_LightningGun",
+      "class": "/Script/Angelscript.WeaponDamageFalloffDataAsset"
+    },
+    "ImpactImpulseStrength": 1.0,
+    "BoneMultiplier": {
+      "$object": "/TFDuels/Lightning/DA_BoneMultiplier_LightningGun.DA_BoneMultiplier_LightningGun",
+      "class": "/Script/Angelscript.BoneMultiplierDataAsset"
+    },
+    "DamageExecutions": [
+      {
+        "TargetType": {
+          "$class": "/Script/Angelscript.DiscoveryHitscanTargetType"
+        },
+        "DamageInstances": [
+          {
+            "Amount": 10.0,
+            "DamageType": "Data.Damage.Normal"
+          },
+          {
+            "Amount": 2.0,
+            "DamageType": "Data.Damage.Environmental"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "skeletalMesh",
+  "package": "/TFDuels/Lightning/SK_LightningGun",
+  "source": "SK_LightningGun.glb",
+  "skeleton": "/Game/Discovery/Items/Firearms/SMGs/SMG_Medium_01/Base/SK_SMG_Medium_01_A_Skeleton.SK_SMG_Medium_01_A_Skeleton",
+  "collision": "none",
+  "scale": 100.0,
+  "materials": [
+    "/TFDuels/Lightning/MI_LightningGun.MI_LightningGun"
+  ]
+}

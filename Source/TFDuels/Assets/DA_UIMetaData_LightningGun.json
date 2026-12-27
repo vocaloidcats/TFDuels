@@ -1,0 +1,97 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_UIMetaData_LightningGun",
+  "class": "/Script/EmbarkUI.UIMetaDataAsset",
+  "subobjects": [
+    {
+      "name": "Info",
+      "class": "/Script/Angelscript.InventoryItemMetaData",
+      "properties": {
+        "PersistenceDataAsset": {
+          "$object": "/TFDuels/Lightning/DA_Persistence_LightningGun.DA_Persistence_LightningGun",
+          "class": "/Script/Angelscript.PersistenceDataAsset"
+        },
+        "ItemName": {
+          "$text": "LIGHTNING GUN"
+        },
+        "ItemDescription": {
+          "$text": "A steady beam. Short range, no recoil, no headshots: only your tracking counts."
+        },
+        "ItemSubCategory": {
+          "$text": "BEAM"
+        },
+        "ItemImage": {
+          "$object": "/TFDuels/Lightning/T_LightningGun.T_LightningGun"
+        },
+        "ItemIcon": {
+          "$object": "/TFDuels/Lightning/T_LightningGun.T_LightningGun"
+        },
+        "ItemCategory": "RangedWeapon"
+      }
+    },
+    {
+      "name": "Stats",
+      "class": "/Script/Angelscript.ItemStatsMetaDataItem",
+      "properties": {
+        "PersistenceDataAsset": {
+          "$object": "/TFDuels/Lightning/DA_Persistence_LightningGun.DA_Persistence_LightningGun",
+          "class": "/Script/Angelscript.PersistenceDataAsset"
+        },
+        "ItemStats": [
+          {
+            "ItemStat": "ItemStat.Damage",
+            "ItemStatDisplay": "BarDisplay",
+            "Value": 2.0
+          },
+          {
+            "ItemStat": "ItemStat.FireRate",
+            "ItemStatDisplay": "BarDisplay",
+            "Value": 10.0
+          },
+          {
+            "ItemStat": "ItemStat.Range",
+            "ItemStatDisplay": "BarDisplay",
+            "Value": 3.0
+          },
+          {
+            "ItemStat": "ItemStat.Accuracy",
+            "ItemStatDisplay": "BarDisplay",
+            "Value": 10.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "Skin",
+      "class": "/Script/Angelscript.WeaponSkinMetaDataItem",
+      "properties": {
+        "PersistenceDataAsset": {
+          "$object": "/TFDuels/Lightning/DA_Persistence_Skin_LightningGun.DA_Persistence_Skin_LightningGun",
+          "class": "/Script/Angelscript.PersistenceDataAsset"
+        },
+        "PrettyName": {
+          "$text": "STANDARD ISSUE"
+        },
+        "Description": {
+          "$text": "Nothing in your hands but the current."
+        },
+        "Image": {
+          "$object": "/TFDuels/Lightning/T_LightningGun.T_LightningGun"
+        }
+      }
+    }
+  ],
+  "properties": {
+    "Items": [
+      {
+        "$export": "Info"
+      },
+      {
+        "$export": "Stats"
+      },
+      {
+        "$export": "Skin"
+      }
+    ]
+  }
+}

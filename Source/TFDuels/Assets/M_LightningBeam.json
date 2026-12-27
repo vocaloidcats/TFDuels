@@ -1,0 +1,22 @@
+{
+  "kind": "material",
+  "package": "/TFDuels/Lightning/M_LightningBeam",
+  "domain": "surface",
+  "shadingModel": "unlit",
+  "blendMode": "additive",
+  "twoSided": true,
+  "shader": "M_LightningBeam.hlsl",
+  "scalars": {
+    "Brightness": 7.0,
+    "Reach": 1000.0,
+    "Slim": 0.0
+  },
+  "vectors": {
+    "BeamColor": [
+      0.22,
+      0.62,
+      1.0,
+      1.0
+    ]
+  }
+}

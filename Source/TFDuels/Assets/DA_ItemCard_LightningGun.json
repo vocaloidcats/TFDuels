@@ -1,0 +1,18 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_ItemCard_LightningGun",
+  "class": "/Script/Angelscript.DiscoveryItemCardDataAsset",
+  "properties": {
+    "PersistenceDataAsset": {
+      "$object": "/TFDuels/Lightning/DA_Persistence_LightningGun.DA_Persistence_LightningGun",
+      "class": "/Script/Angelscript.PersistenceDataAsset"
+    },
+    "Item": {
+      "$object": "/TFDuels/Lightning/DA_Item_LightningGun.DA_Item_LightningGun"
+    },
+    "Attitude": {
+      "$object": "/Game/Discovery/Animation/Attitudes/DA_Attitude_Magnum357.DA_Attitude_Magnum357"
+    },
+    "DevelopmentAvailability": "UserFacing"
+  }
+}

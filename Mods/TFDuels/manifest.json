@@ -1,0 +1,515 @@
+{
+  "formatVersion": 1,
+  "id": "TFDuels",
+  "version": "1.17.3",
+  "description": "Vampire duel ladder: 1v1 on 12 floating arenas. Damage you deal heals you.",
+  "target": "discovery-12.01-1439418",
+  "mounts": [
+    {
+      "root": "/TFDuels/",
+      "contentPath": "../../../Discovery/Plugins/Mods/TFDuels/Content/"
+    }
+  ],
+  "assets": [
+    {
+      "package": "/TFDuels/DA_GameMode_TFDuels",
+      "objectPath": "/TFDuels/DA_GameMode_TFDuels.DA_GameMode_TFDuels",
+      "class": "/Script/Angelscript.DiscoveryGameModeDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/DA_Map_TFDuels",
+      "objectPath": "/TFDuels/DA_Map_TFDuels.DA_Map_TFDuels",
+      "class": "/Script/Angelscript.DiscoveryMapDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "Level": "/TFDuels/Maps/TFDuels.TFDuels"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_BoneMultiplier_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_BoneMultiplier_LightningGun.DA_BoneMultiplier_LightningGun",
+      "class": "/Script/Angelscript.BoneMultiplierDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_DamageFalloff_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_DamageFalloff_LightningGun.DA_DamageFalloff_LightningGun",
+      "class": "/Script/Angelscript.WeaponDamageFalloffDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_DispersionState_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_DispersionState_LightningGun.DA_DispersionState_LightningGun",
+      "class": "/Script/Angelscript.DispersionStateDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_ItemCard_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_ItemCard_LightningGun.DA_ItemCard_LightningGun",
+      "class": "/Script/Angelscript.DiscoveryItemCardDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "DevelopmentAvailability": "UserFacing"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_Item_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_Item_LightningGun.DA_Item_LightningGun",
+      "class": "/Script/Angelscript.DiscoveryItemDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_LightningGun_Visuals",
+      "objectPath": "/TFDuels/Lightning/DA_LightningGun_Visuals.DA_LightningGun_Visuals",
+      "class": "/Script/Angelscript.WeaponVisualsDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_Persistence_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_Persistence_LightningGun.DA_Persistence_LightningGun",
+      "class": "/Script/Angelscript.PersistenceDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "AssetId": "2780434273630417",
+        "Identifier": "(TagName=\"Online.Mod.TFDuels.Lightning.DA_Persistence_LightningGun\")"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_Persistence_LightningGun_Bucket",
+      "objectPath": "/TFDuels/Lightning/DA_Persistence_LightningGun_Bucket.DA_Persistence_LightningGun_Bucket",
+      "class": "/Script/Angelscript.PersistenceDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "AssetId": "3287559714314188",
+        "Identifier": "(TagName=\"Online.Mod.TFDuels.Lightning.DA_Persistence_LightningGun_Bucket\")"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_Persistence_Skin_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_Persistence_Skin_LightningGun.DA_Persistence_Skin_LightningGun",
+      "class": "/Script/Angelscript.PersistenceDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "AssetId": "2686187507976409",
+        "Identifier": "(TagName=\"Online.Mod.TFDuels.Lightning.DA_Persistence_Skin_LightningGun\")"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_ProjectileProperties_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_ProjectileProperties_LightningGun.DA_ProjectileProperties_LightningGun",
+      "class": "/Script/Angelscript.HitScanProjectilePropertiesDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_Skin_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_Skin_LightningGun.DA_Skin_LightningGun",
+      "class": "/Script/Angelscript.WeaponSkinDataAsset",
+      "kind": "dataAsset",
+      "override": false,
+      "tags": {
+        "BelongsToItem": "/TFDuels/Lightning/DA_Item_LightningGun.DA_Item_LightningGun",
+        "DevelopmentAvailability": "UserFacing",
+        "FrontendSortPriority": "0",
+        "PersistenceDataAsset": "/Script/Angelscript.PersistenceDataAsset'/TFDuels/Lightning/DA_Persistence_Skin_LightningGun.DA_Persistence_Skin_LightningGun'",
+        "Rarity": "Legendary",
+        "Tags": "(GameplayTags=((TagName=\"Online.Season.1\")))"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_UIMetaData_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_UIMetaData_LightningGun.DA_UIMetaData_LightningGun",
+      "class": "/Script/EmbarkUI.UIMetaDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/DA_WeaponPendulumProperties_LightningGun",
+      "objectPath": "/TFDuels/Lightning/DA_WeaponPendulumProperties_LightningGun.DA_WeaponPendulumProperties_LightningGun",
+      "class": "/Script/Angelscript.WeaponPendulumPropertiesDataAsset",
+      "kind": "dataAsset",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/MI_LightningGun",
+      "objectPath": "/TFDuels/Lightning/MI_LightningGun.MI_LightningGun",
+      "class": "/Script/Engine.MaterialInstanceConstant",
+      "kind": "materialInstance",
+      "override": false,
+      "tags": {
+        "Parent": "/Script/Engine.MaterialInstanceConstant'/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS'"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/M_LightningBeam",
+      "objectPath": "/TFDuels/Lightning/M_LightningBeam.M_LightningBeam",
+      "class": "/Script/Engine.Material",
+      "kind": "material",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/SK_LightningGun",
+      "objectPath": "/TFDuels/Lightning/SK_LightningGun.SK_LightningGun",
+      "class": "/Script/Engine.SkeletalMesh",
+      "kind": "skeletalMesh",
+      "override": false,
+      "tags": {
+        "Skeleton": "/Script/Engine.Skeleton'/Game/Discovery/Items/Firearms/SMGs/SMG_Medium_01/Base/SK_SMG_Medium_01_A_Skeleton.SK_SMG_Medium_01_A_Skeleton'"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/SM_LightningBeam",
+      "objectPath": "/TFDuels/Lightning/SM_LightningBeam.SM_LightningBeam",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/SM_LightningGun",
+      "objectPath": "/TFDuels/Lightning/SM_LightningGun.SM_LightningGun",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/S_LightningHum",
+      "objectPath": "/TFDuels/Lightning/S_LightningHum.S_LightningHum",
+      "class": "/Script/Engine.SoundWave",
+      "kind": "soundWave",
+      "override": false,
+      "tags": {
+        "NumChannels": "1",
+        "SampleRate": "44100"
+      }
+    },
+    {
+      "package": "/TFDuels/Lightning/T_LightningGun",
+      "objectPath": "/TFDuels/Lightning/T_LightningGun.T_LightningGun",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/T_LightningGun_Colour",
+      "objectPath": "/TFDuels/Lightning/T_LightningGun_Colour.T_LightningGun_Colour",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/T_LightningGun_Light",
+      "objectPath": "/TFDuels/Lightning/T_LightningGun_Light.T_LightningGun_Light",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Lightning/T_LightningGun_Surface",
+      "objectPath": "/TFDuels/Lightning/T_LightningGun_Surface.T_LightningGun_Surface",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Maps/TFDuels",
+      "objectPath": "/TFDuels/Maps/TFDuels.TFDuels",
+      "class": "/Script/Engine.World",
+      "kind": "level",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Maps/TFDuels_Fly",
+      "objectPath": "/TFDuels/Maps/TFDuels_Fly.TFDuels_Fly",
+      "class": "/Script/Engine.World",
+      "kind": "level",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Materials/MI_DevFloor",
+      "objectPath": "/TFDuels/Materials/MI_DevFloor.MI_DevFloor",
+      "class": "/Script/Engine.MaterialInstanceConstant",
+      "kind": "materialInstance",
+      "override": false,
+      "tags": {
+        "Parent": "/Script/Engine.Material'/Game/Discovery/MaterialLibrary/Master/M_2LayerBlend_01.M_2LayerBlend_01'"
+      }
+    },
+    {
+      "package": "/TFDuels/Materials/MI_DevWall",
+      "objectPath": "/TFDuels/Materials/MI_DevWall.MI_DevWall",
+      "class": "/Script/Engine.MaterialInstanceConstant",
+      "kind": "materialInstance",
+      "override": false,
+      "tags": {
+        "Parent": "/Script/Engine.Material'/Game/Discovery/MaterialLibrary/Master/M_2LayerBlend_01.M_2LayerBlend_01'"
+      }
+    },
+    {
+      "package": "/TFDuels/Materials/M_Line",
+      "objectPath": "/TFDuels/Materials/M_Line.M_Line",
+      "class": "/Script/Engine.Material",
+      "kind": "material",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Materials/M_Sky",
+      "objectPath": "/TFDuels/Materials/M_Sky.M_Sky",
+      "class": "/Script/Engine.Material",
+      "kind": "material",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Meshes/SM_BlockSides",
+      "objectPath": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Meshes/SM_BlockTop",
+      "objectPath": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Meshes/SM_Line",
+      "objectPath": "/TFDuels/Meshes/SM_Line.SM_Line",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Meshes/SM_Sky",
+      "objectPath": "/TFDuels/Meshes/SM_Sky.SM_Sky",
+      "class": "/Script/Engine.StaticMesh",
+      "kind": "staticMesh",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Textures/T_DevFloor",
+      "objectPath": "/TFDuels/Textures/T_DevFloor.T_DevFloor",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/Textures/T_DevWall",
+      "objectPath": "/TFDuels/Textures/T_DevWall.T_DevWall",
+      "class": "/Script/Engine.Texture2D",
+      "kind": "texture",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/WBP_ArenaBoard",
+      "objectPath": "/TFDuels/WBP_ArenaBoard.WBP_ArenaBoard_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/WBP_Card",
+      "objectPath": "/TFDuels/WBP_Card.WBP_Card_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/WBP_Keys",
+      "objectPath": "/TFDuels/WBP_Keys.WBP_Keys_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/WBP_Menu",
+      "objectPath": "/TFDuels/WBP_Menu.WBP_Menu_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    },
+    {
+      "package": "/TFDuels/WBP_Summary",
+      "objectPath": "/TFDuels/WBP_Summary.WBP_Summary_C",
+      "class": "/Script/UMG.WidgetBlueprintGeneratedClass",
+      "kind": "widget",
+      "override": false
+    }
+  ],
+  "scripts": [
+    "Script/TFDuelsBars.as",
+    "Script/TFDuelsBotAim.as",
+    "Script/TFDuelsCore.as",
+    "Script/TFDuelsDestruction.as",
+    "Script/TFDuelsGameMode.as",
+    "Script/TFDuelsGuns.as",
+    "Script/TFDuelsHitreg.as",
+    "Script/TFDuelsHud.as",
+    "Script/TFDuelsKit.as",
+    "Script/TFDuelsLeftovers.as",
+    "Script/TFDuelsLightning.as",
+    "Script/TFDuelsLooks.as",
+    "Script/TFDuelsMap.as",
+    "Script/TFDuelsMatch.as",
+    "Script/TFDuelsMenu.as",
+    "Script/TFDuelsMods.as",
+    "Script/TFDuelsRecoil.as",
+    "Script/TFDuelsRecords.as",
+    "Script/TFDuelsReticle.as",
+    "Script/TFDuelsSets.as",
+    "Script/TFDuelsSpawnFx.as",
+    "Script/TFDuelsVampire.as"
+  ],
+  "matchPresets": "match_presets.json",
+  "containers": [
+    {
+      "toc": "Content/Paks/TFDuels_P.utoc",
+      "encoding": "EmbarkUE",
+      "signed": false
+    }
+  ],
+  "files": [
+    {
+      "path": "Content/Paks/TFDuels_P.pak",
+      "bytes": 347,
+      "sha256": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd"
+    },
+    {
+      "path": "Content/Paks/TFDuels_P.ucas",
+      "bytes": 15035844,
+      "sha256": "9ab627da847e0dfe3ff2144d408d82097f1c6e2dc621d789051866e853e9c4a0"
+    },
+    {
+      "path": "Content/Paks/TFDuels_P.utoc",
+      "bytes": 7456,
+      "sha256": "12a27e4c668f2bbdf0bf292954c342cd4cb98a3fe6600aea6605c0d09d3adf6e"
+    },
+    {
+      "path": "Script/TFDuelsBars.as",
+      "bytes": 939,
+      "sha256": "45d130e49dee6414a458b82a646a168b6d67c606be8d5530addba44534e2a20a"
+    },
+    {
+      "path": "Script/TFDuelsBotAim.as",
+      "bytes": 4581,
+      "sha256": "e283a2128c333c38d1a2ff35af4ba44681cb50b94a6afbc0cfbfe5335c93dd1c"
+    },
+    {
+      "path": "Script/TFDuelsCore.as",
+      "bytes": 84910,
+      "sha256": "7fb80d6c406e250de73b3e3f5c65b7b33ba977ef1ec0b906b466cb3817c9743b"
+    },
+    {
+      "path": "Script/TFDuelsDestruction.as",
+      "bytes": 1191,
+      "sha256": "69fe5724355288b231168d81de952e88898c2ede310eae2505affcd8b3f1942f"
+    },
+    {
+      "path": "Script/TFDuelsGameMode.as",
+      "bytes": 1185,
+      "sha256": "aec5e6831d2b77ca38964f49cd9ec9dae2676d06a0749060430ecde285bb042a"
+    },
+    {
+      "path": "Script/TFDuelsGuns.as",
+      "bytes": 9425,
+      "sha256": "a2d858bc9131eca7556c431d5268f1e0b087f7243698d4b93c99b63dd5ceb260"
+    },
+    {
+      "path": "Script/TFDuelsHitreg.as",
+      "bytes": 7710,
+      "sha256": "d18afc079a268a7e89571a5886e17d6dfcff99cf38d866487d597730b2fd5720"
+    },
+    {
+      "path": "Script/TFDuelsHud.as",
+      "bytes": 2538,
+      "sha256": "8abeac24748c3aa1b38a306defbe72f52b16da1b3d00a0bc201ebd31becaf2c7"
+    },
+    {
+      "path": "Script/TFDuelsKit.as",
+      "bytes": 7788,
+      "sha256": "86c6728695b2b39df36ec8f39014782972b4b3bdd277328a883d60f6c0c2fa13"
+    },
+    {
+      "path": "Script/TFDuelsLeftovers.as",
+      "bytes": 3998,
+      "sha256": "4dc6734bafa35db303f1a936f1f16bdd242bbf32fb59dd6201b8a092e313dcde"
+    },
+    {
+      "path": "Script/TFDuelsLightning.as",
+      "bytes": 16423,
+      "sha256": "5f76b273e153a7349ac2e7cc78415eb9d884fddf11f47d32897908948e94ef3c"
+    },
+    {
+      "path": "Script/TFDuelsLooks.as",
+      "bytes": 22806,
+      "sha256": "16b38c945070f2f4e50bfa05406372869039dada4599be4663792b2beab45c4d"
+    },
+    {
+      "path": "Script/TFDuelsMap.as",
+      "bytes": 1240,
+      "sha256": "e4882c98057bdf561e23782d92003f89f7f56b9d89cf2545e7c2bf9e7e821bec"
+    },
+    {
+      "path": "Script/TFDuelsMatch.as",
+      "bytes": 631,
+      "sha256": "061022d1e34b1863e5403b104e916833ad729ca2e1ba188d31f53c6b7bd3e9f5"
+    },
+    {
+      "path": "Script/TFDuelsMenu.as",
+      "bytes": 38381,
+      "sha256": "79df12aabed25d6b1659de38dd3f78b0b959036547e8d028fa0a27f39f62c8cc"
+    },
+    {
+      "path": "Script/TFDuelsMods.as",
+      "bytes": 15578,
+      "sha256": "802326114ed980749f8ea8aa5e5c20bf0d7d708581d0c2a46f678de15f9c8aaa"
+    },
+    {
+      "path": "Script/TFDuelsRecoil.as",
+      "bytes": 3174,
+      "sha256": "eea3567f78049719bb7f6baca9bfe2cea7e23899898b3ccd6032ae201e5a761e"
+    },
+    {
+      "path": "Script/TFDuelsRecords.as",
+      "bytes": 9224,
+      "sha256": "76166c45112c8bccf84a0b32159c380648c50f94986edf1b4b1dd15e6c2f3e8f"
+    },
+    {
+      "path": "Script/TFDuelsReticle.as",
+      "bytes": 1008,
+      "sha256": "6e12d1cfd1c98fd17aa9fd27e7bd9224855bbe0fbfedebb39a480b1ecc1c7a53"
+    },
+    {
+      "path": "Script/TFDuelsSets.as",
+      "bytes": 26789,
+      "sha256": "d2a2b9dde840feea8d5d8f7c98c47e179ffd88d41e0464997b399d90cdb2cb33"
+    },
+    {
+      "path": "Script/TFDuelsSpawnFx.as",
+      "bytes": 1182,
+      "sha256": "9c4c2e169b68368ed2b5bc3077e316003e46d6391864df7639399e15620574cd"
+    },
+    {
+      "path": "Script/TFDuelsVampire.as",
+      "bytes": 1931,
+      "sha256": "5ebf5d176ecbfc699e9eebf49fee46eb81f7c38e9089088cc2ca09ba7c1247fe"
+    },
+    {
+      "path": "match_presets.json",
+      "bytes": 393,
+      "sha256": "a8850132d6d43a9633dbf18c1b586f575a61ce031f38de44586c97dee4e6e0ae"
+    }
+  ]
+}

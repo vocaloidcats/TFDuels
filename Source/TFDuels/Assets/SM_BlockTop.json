@@ -1,0 +1,10 @@
+{
+  "kind": "staticMesh",
+  "package": "/TFDuels/Meshes/SM_BlockTop",
+  "source": "block_top.glb",
+  "scale": 100.0,
+  "collision": "none",
+  "materials": [
+    "/TFDuels/Materials/MI_DevFloor.MI_DevFloor"
+  ]
+}

@@ -1,0 +1,823 @@
+{
+ "kind": "widget",
+ "package": "/TFDuels/WBP_Summary",
+ "parentClass": "/Script/Angelscript.TFDuelsWidget",
+ "root": {
+  "name": "RootCanvas",
+  "class": "/Script/UMG.CanvasPanel",
+  "children": [
+   {
+    "name": "SummarySize",
+    "class": "/Script/UMG.SizeBox",
+    "slot": {
+     "properties": {
+      "bAutoSize": true,
+      "LayoutData": {
+       "Offsets": {
+        "Left": 0,
+        "Top": -20,
+        "Right": 0,
+        "Bottom": 0
+       },
+       "Anchors": {
+        "Minimum": {
+         "X": 0.5,
+         "Y": 1
+        },
+        "Maximum": {
+         "X": 0.5,
+         "Y": 1
+        }
+       },
+       "Alignment": {
+        "X": 0.5,
+        "Y": 1
+       }
+      }
+     }
+    },
+    "properties": {
+     "WidthOverride": 780,
+     "bOverride_WidthOverride": true
+    },
+    "children": [
+     {
+      "name": "Summary",
+      "class": "/Script/UMG.Overlay",
+      "children": [
+       {
+        "name": "SummaryBack",
+        "class": "/Script/Angelscript.EmbarkImageWidget",
+        "slot": {
+         "properties": {
+          "HorizontalAlignment": "HAlign_Fill",
+          "VerticalAlignment": "VAlign_Fill"
+         }
+        }
+       },
+       {
+        "name": "SummaryList",
+        "class": "/Script/UMG.VerticalBox",
+        "children": [
+         {
+          "name": "SummaryTop",
+          "class": "/Script/UMG.HorizontalBox",
+          "slot": {
+           "properties": {
+            "Padding": {
+             "Left": 16,
+             "Top": 16,
+             "Right": 16,
+             "Bottom": 12
+            }
+           }
+          },
+          "children": [
+           {
+            "name": "SummaryWho",
+            "class": "/Script/UMG.SizeBox",
+            "slot": {
+             "properties": {
+              "Size": {
+               "SizeRule": "Automatic",
+               "Value": 1
+              },
+              "Padding": {
+               "Left": 4,
+               "Top": 0,
+               "Right": 16,
+               "Bottom": 0
+              },
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Center"
+             }
+            },
+            "properties": {
+             "WidthOverride": 230,
+             "bOverride_WidthOverride": true
+            },
+            "children": [
+             {
+              "name": "SummaryWords",
+              "class": "/Script/UMG.VerticalBox",
+              "children": [
+               {
+                "name": "SummaryTitle",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 16
+                  }
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "SummaryName",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 9
+                  }
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "SummaryDevice",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 9
+                  }
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "SummaryGun",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "name": "SummaryFacts",
+            "class": "/Script/UMG.VerticalBox",
+            "slot": {
+             "properties": {
+              "Size": {
+               "SizeRule": "Fill",
+               "Value": 1
+              },
+              "Padding": {
+               "Left": 0,
+               "Top": 0,
+               "Right": 0,
+               "Bottom": 0
+              },
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Center"
+             }
+            },
+            "children": [
+             {
+              "name": "FactHead",
+              "class": "/Script/UMG.HorizontalBox",
+              "slot": {
+               "properties": {
+                "Padding": {
+                 "Left": 14,
+                 "Top": 2,
+                 "Right": 14,
+                 "Bottom": 9
+                }
+               }
+              },
+              "children": [
+               {
+                "name": "FactHead0",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Fill",
+                   "Value": 1.5
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "FactHead1",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Fill",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Right",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "FactHead2",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Fill",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Right",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "FactHead3",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Fill",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Right",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               }
+              ]
+             },
+             {
+              "name": "Mine",
+              "class": "/Script/UMG.Overlay",
+              "slot": {
+               "properties": {
+                "Padding": {
+                 "Left": 0,
+                 "Top": 0,
+                 "Right": 0,
+                 "Bottom": 4
+                }
+               }
+              },
+              "children": [
+               {
+                "name": "MineBack",
+                "class": "/Script/Angelscript.EmbarkImageWidget",
+                "slot": {
+                 "properties": {
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Fill"
+                 }
+                }
+               },
+               {
+                "name": "MineLine",
+                "class": "/Script/UMG.HorizontalBox",
+                "children": [
+                 {
+                  "name": "MineName",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1.5
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Left",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "MineValue1",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "MineValue2",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "MineValue3",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 }
+                ],
+                "slot": {
+                 "properties": {
+                  "Padding": {
+                   "Left": 14,
+                   "Top": 12,
+                   "Right": 14,
+                   "Bottom": 12
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                }
+               }
+              ]
+             },
+             {
+              "name": "Theirs",
+              "class": "/Script/UMG.Overlay",
+              "slot": {
+               "properties": {
+                "Padding": {
+                 "Left": 0,
+                 "Top": 0,
+                 "Right": 0,
+                 "Bottom": 4
+                }
+               }
+              },
+              "children": [
+               {
+                "name": "TheirsBack",
+                "class": "/Script/Angelscript.EmbarkImageWidget",
+                "slot": {
+                 "properties": {
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Fill"
+                 }
+                }
+               },
+               {
+                "name": "TheirsLine",
+                "class": "/Script/UMG.HorizontalBox",
+                "children": [
+                 {
+                  "name": "TheirsName",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1.5
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Left",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "TheirsValue1",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "TheirsValue2",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 },
+                 {
+                  "name": "TheirsValue3",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "slot": {
+                   "properties": {
+                    "Size": {
+                     "SizeRule": "Fill",
+                     "Value": 1
+                    },
+                    "Padding": {
+                     "Left": 0,
+                     "Top": 0,
+                     "Right": 0,
+                     "Bottom": 0
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  },
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Right",
+                   "TextOverflowPolicy": "Ellipsis"
+                  }
+                 }
+                ],
+                "slot": {
+                 "properties": {
+                  "Padding": {
+                   "Left": 14,
+                   "Top": 12,
+                   "Right": 14,
+                   "Bottom": 12
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "RematchBox",
+          "class": "/Script/UMG.Overlay",
+          "children": [
+           {
+            "name": "RematchBoxBack",
+            "class": "/Script/Angelscript.EmbarkImageWidget",
+            "slot": {
+             "properties": {
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Fill"
+             }
+            }
+           },
+           {
+            "name": "Rematch",
+            "class": "/Script/UMG.VerticalBox",
+            "children": [
+             {
+              "name": "RematchLine",
+              "class": "/Script/UMG.HorizontalBox",
+              "children": [
+               {
+                "name": "RematchKeyBox",
+                "class": "/Script/UMG.Overlay",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Automatic",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Fill"
+                 }
+                },
+                "children": [
+                 {
+                  "name": "RematchKeyBoxBack",
+                  "class": "/Script/Angelscript.EmbarkImageWidget",
+                  "slot": {
+                   "properties": {
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Fill"
+                   }
+                  }
+                 },
+                 {
+                  "name": "RematchKey",
+                  "class": "/Script/Angelscript.EmbarkTextBlock",
+                  "properties": {
+                   "Text": {
+                    "$text": ""
+                   },
+                   "TextJustification": "Center",
+                   "TextOverflowPolicy": "Ellipsis"
+                  },
+                  "slot": {
+                   "properties": {
+                    "Padding": {
+                     "Left": 20,
+                     "Top": 13,
+                     "Right": 20,
+                     "Bottom": 13
+                    },
+                    "HorizontalAlignment": "HAlign_Fill",
+                    "VerticalAlignment": "VAlign_Center"
+                   }
+                  }
+                 }
+                ]
+               },
+               {
+                "name": "RematchTitle",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Automatic",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 18,
+                   "Top": 15,
+                   "Right": 14,
+                   "Bottom": 15
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               },
+               {
+                "name": "RematchNote",
+                "class": "/Script/Angelscript.EmbarkTextBlock",
+                "slot": {
+                 "properties": {
+                  "Size": {
+                   "SizeRule": "Fill",
+                   "Value": 1
+                  },
+                  "Padding": {
+                   "Left": 0,
+                   "Top": 0,
+                   "Right": 0,
+                   "Bottom": 0
+                  },
+                  "HorizontalAlignment": "HAlign_Fill",
+                  "VerticalAlignment": "VAlign_Center"
+                 }
+                },
+                "properties": {
+                 "Text": {
+                  "$text": ""
+                 },
+                 "TextJustification": "Left",
+                 "TextOverflowPolicy": "Ellipsis"
+                }
+               }
+              ]
+             },
+             {
+              "name": "RematchBarSize",
+              "class": "/Script/UMG.SizeBox",
+              "properties": {
+               "HeightOverride": 3,
+               "bOverride_HeightOverride": true
+              },
+              "children": [
+               {
+                "name": "RematchBar",
+                "class": "/Script/Angelscript.EmbarkImageWidget",
+                "properties": {
+                 "RenderTransformPivot": {
+                  "X": 0,
+                  "Y": 0.5
+                 }
+                }
+               }
+              ]
+             }
+            ],
+            "slot": {
+             "properties": {
+              "Padding": {
+               "Left": 0,
+               "Top": 0,
+               "Right": 0,
+               "Bottom": 0
+              },
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Center"
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "slot": {
+         "properties": {
+          "Padding": {
+           "Left": 0,
+           "Top": 0,
+           "Right": 0,
+           "Bottom": 0
+          },
+          "HorizontalAlignment": "HAlign_Fill",
+          "VerticalAlignment": "VAlign_Center"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

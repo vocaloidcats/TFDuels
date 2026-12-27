@@ -1,0 +1,13 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/DA_Map_TFDuels",
+  "class": "/Script/Angelscript.DiscoveryMapDataAsset",
+  "properties": {
+    "Level": { "$object": "/TFDuels/Maps/TFDuels.TFDuels" },
+    "DevelopmentAvailability": "UserFacing",
+    "DisplayName": { "$text": "TFDuels" }
+  },
+  "assetRegistryTags": {
+    "Level": "/TFDuels/Maps/TFDuels.TFDuels"
+  }
+}

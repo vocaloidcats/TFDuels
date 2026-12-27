@@ -1,0 +1,109 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_WeaponPendulumProperties_LightningGun",
+  "class": "/Script/Angelscript.WeaponPendulumPropertiesDataAsset",
+  "subobjects": [
+    {
+      "name": "Fire",
+      "class": "/Script/Angelscript.WeaponAutoFiringBehavior",
+      "properties": {
+        "ProjectileProperties": {
+          "$object": "/TFDuels/Lightning/DA_ProjectileProperties_LightningGun.DA_ProjectileProperties_LightningGun",
+          "class": "/Script/Angelscript.HitScanProjectilePropertiesDataAsset"
+        },
+        "FireRate": 1200.0,
+        "DispersionProfile": {
+          "$object": "/TFDuels/Lightning/DA_DispersionState_LightningGun.DA_DispersionState_LightningGun",
+          "class": "/Script/Angelscript.DispersionStateDataAsset"
+        }
+      }
+    },
+    {
+      "name": "Zoom",
+      "class": "/Script/Angelscript.WeaponZoomConfiguration",
+      "properties": {
+        "bShowCrosshairWhileZooming": true,
+        "ZoomingTime": 0.2,
+        "ZoomingBlockingTags": [
+          "Ability.Item.Reload.Pendulum"
+        ],
+        "ZoomingCurve": {
+          "ExternalCurve": {
+            "$object": "/Game/Discovery/Animation/Curves/DA_ZoomCurve.DA_ZoomCurve",
+            "class": "/Script/Engine.CurveFloat"
+          }
+        }
+      }
+    },
+    {
+      "name": "Reload",
+      "class": "/Script/Angelscript.WeaponFullReloadBehavior",
+      "properties": {
+        "ReloadTimeEmpty": 1.6,
+        "ReloadTimeEmptyRestockTriggerPoint": 1.1,
+        "ReloadTimeTactical": 1.6,
+        "ReloadTimeTacticalRestockTriggerPoint": 1.1
+      }
+    },
+    {
+      "name": "Ammo",
+      "class": "/Script/Angelscript.ItemAmmoClipOnlyConfiguration",
+      "properties": {
+        "MaxAmmo": 200
+      }
+    }
+  ],
+  "properties": {
+    "FiringBehavior": {
+      "$export": "Fire"
+    },
+    "ReloadingBehavior": {
+      "$export": "Reload"
+    },
+    "AmmoConfiguration": {
+      "$export": "Ammo"
+    },
+    "ZoomingConfiguration": {
+      "$export": "Zoom"
+    },
+    "bEnableCameraShake": false,
+    "AimAssistCategory": "AimAssistCategory.AssaultRifles",
+    "PropertyTags": [
+      "Item.Property.Ranged"
+    ],
+    "DefaultSkin": {
+      "$object": "/TFDuels/Lightning/DA_Skin_LightningGun.DA_Skin_LightningGun"
+    },
+    "UndeployTime": 0.23,
+    "DeployTime": 0.23,
+    "CrosshairTags": [
+      "UI.Crosshair.SpreadCross"
+    ],
+    "DefaultInstigatorSourceTag": "InstigatorSourceTag.Item.SMGs.SMG_Medium_01",
+    "AnimationDataAsset": {
+      "$object": "/Game/Discovery/Items/Firearms/SMGs/SMG_Medium_01/DA_ItemAnimation_SMG_Medium_01.DA_ItemAnimation_SMG_Medium_01",
+      "class": "/Script/Angelscript.ItemAnimationDataAsset"
+    },
+    "ArchetypeAnimationBundle": {
+      "$object": "/Game/Discovery/Animation/ItemAnimationDataAssets/DA_AnimBundle_Archetype_Rifle.DA_AnimBundle_Archetype_Rifle",
+      "class": "/Script/Angelscript.WeaponAnimationBundle"
+    },
+    "ItemAnimationBundle": {
+      "$object": "/Game/Discovery/Items/Firearms/SMGs/SMG_Medium_01/DA_AnimBundle_SMG_Medium_01.DA_AnimBundle_SMG_Medium_01",
+      "class": "/Script/Angelscript.WeaponAnimationBundle"
+    },
+    "bHasFrontendOffsetTransform": true,
+    "FrontendOffsetTransform": {
+      "Translation": {
+        "X": -6.0,
+        "Y": 0.0,
+        "Z": -3.0
+      },
+      "Scale3D": {
+        "X": 1.2,
+        "Y": 1.2,
+        "Z": 1.2
+      }
+    }
+  }
+}

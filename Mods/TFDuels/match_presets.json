@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    "TFDuels"
+  ],
+  "gameModes": [
+    "Development"
+  ],
+  "presets": [
+    {
+      "id": "tfduels",
+      "label": "TFDuels",
+      "scenarioName": "Development",
+      "gameMode": "Development",
+      "map": "TFDuels",
+      "maxSquads": 16,
+      "maxSquadSize": 2,
+      "fillWithBots": false,
+      "maxPlayers": 12
+    }
+  ]
+}

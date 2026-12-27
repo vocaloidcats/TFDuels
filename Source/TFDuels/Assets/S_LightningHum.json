@@ -1,0 +1,9 @@
+{
+  "kind": "soundWave",
+  "package": "/TFDuels/Lightning/S_LightningHum",
+  "source": "S_LightningHum.wav",
+  "looping": true,
+  "volume": 0.55,
+  "soundClass": "/Game/Discovery/Audio/SoundClasses/Weapons.Weapons",
+  "attenuation": "/Game/Discovery/Audio/Attenuation/Generic_NoOcclusion.Generic_NoOcclusion"
+}

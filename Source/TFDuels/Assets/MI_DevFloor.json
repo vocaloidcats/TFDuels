@@ -1,0 +1,19 @@
+{
+  "kind": "materialInstance",
+  "package": "/TFDuels/Materials/MI_DevFloor",
+  "parent": "/Game/Discovery/MaterialLibrary/Master/M_2LayerBlend_01.M_2LayerBlend_01",
+  "scalars": {
+    "BaseRoughness": 0.7
+  },
+  "vectors": {
+    "BaseColorTint": [
+      2.0,
+      2.0,
+      2.0,
+      1.0
+    ]
+  },
+  "textures": {
+    "BaseColorTexture": "/TFDuels/Textures/T_DevFloor.T_DevFloor"
+  }
+}

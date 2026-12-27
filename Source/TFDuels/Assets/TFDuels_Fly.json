@@ -1,0 +1,348 @@
+{
+  "kind": "level",
+  "package": "/TFDuels/Maps/TFDuels_Fly",
+  "worldSettings": {
+    "KillZ": -5000.0,
+    "DefaultGameMode": {
+      "$object": "/Script/Engine.GameModeBase",
+      "class": "/Script/CoreUObject.Class"
+    }
+  },
+  "actors": [
+    {
+      "name": "Arena1",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Arena1Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena2",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        12000,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Arena2Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        12000,
+        0,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena3",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        24000,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Arena3Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        24000,
+        0,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena4",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        36000,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Arena4Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        36000,
+        0,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena5",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        0,
+        12000,
+        0
+      ]
+    },
+    {
+      "name": "Arena5Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        0,
+        12000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena6",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        12000,
+        12000,
+        0
+      ]
+    },
+    {
+      "name": "Arena6Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        12000,
+        12000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena7",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        24000,
+        12000,
+        0
+      ]
+    },
+    {
+      "name": "Arena7Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        24000,
+        12000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena8",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        36000,
+        12000,
+        0
+      ]
+    },
+    {
+      "name": "Arena8Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        36000,
+        12000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena9",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        0,
+        24000,
+        0
+      ]
+    },
+    {
+      "name": "Arena9Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        0,
+        24000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena10",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        12000,
+        24000,
+        0
+      ]
+    },
+    {
+      "name": "Arena10Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        12000,
+        24000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena11",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        24000,
+        24000,
+        0
+      ]
+    },
+    {
+      "name": "Arena11Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        24000,
+        24000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "Arena12",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockSides.SM_BlockSides",
+      "location": [
+        36000,
+        24000,
+        0
+      ]
+    },
+    {
+      "name": "Arena12Top",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_BlockTop.SM_BlockTop",
+      "location": [
+        36000,
+        24000,
+        0
+      ],
+      "collisionProfile": "NoCollision"
+    },
+    {
+      "name": "SkyDome",
+      "class": "StaticMeshActor",
+      "mesh": "/TFDuels/Meshes/SM_Sky.SM_Sky",
+      "location": [
+        0,
+        0,
+        0
+      ],
+      "collisionProfile": "NoCollision",
+      "componentProperties": {
+        "CastShadow": false,
+        "bAffectDistanceFieldLighting": false,
+        "bAffectDynamicIndirectLighting": false
+      }
+    },
+    {
+      "name": "Spawn_1",
+      "class": "PlayerStart",
+      "location": [
+        -1600,
+        0,
+        150
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Spawn_2",
+      "class": "PlayerStart",
+      "location": [
+        1600,
+        0,
+        150
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "name": "Sun",
+      "class": "DirectionalLight",
+      "location": [
+        0,
+        0,
+        3000
+      ],
+      "rotation": [
+        -45,
+        35,
+        0
+      ],
+      "componentProperties": {
+        "Mobility": "Movable",
+        "Intensity": 8.0,
+        "bAtmosphereSunLight": true
+      }
+    },
+    {
+      "name": "Ambient",
+      "class": "SkyLight",
+      "location": [
+        0,
+        0,
+        1000
+      ],
+      "componentProperties": {
+        "Mobility": "Movable",
+        "bRealTimeCapture": true,
+        "bLowerHemisphereIsBlack": true,
+        "LowerHemisphereColor": {
+          "R": 0.45,
+          "G": 0.58,
+          "B": 0.8,
+          "A": 1.0
+        }
+      }
+    }
+  ]
+}

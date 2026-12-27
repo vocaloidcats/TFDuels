@@ -1,0 +1,11 @@
+{
+  "kind": "material",
+  "package": "/TFDuels/Materials/M_Line",
+  "domain": "surface",
+  "shadingModel": "unlit",
+  "blendMode": "opaque",
+  "twoSided": true,
+  "shader": "M_Line.hlsl",
+  "scalars": { "Brightness": 1.5 },
+  "vectors": { "LineColor": [1.0, 0.65, 0.0, 1.0] }
+}

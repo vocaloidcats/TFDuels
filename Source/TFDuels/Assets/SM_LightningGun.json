@@ -1,0 +1,10 @@
+{
+  "kind": "staticMesh",
+  "package": "/TFDuels/Lightning/SM_LightningGun",
+  "source": "SM_LightningGun.glb",
+  "scale": 100.0,
+  "collision": "none",
+  "materials": [
+    "/TFDuels/Lightning/MI_LightningGun.MI_LightningGun"
+  ]
+}

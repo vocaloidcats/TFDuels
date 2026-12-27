@@ -1,0 +1,30 @@
+{
+  "kind": "materialInstance",
+  "package": "/TFDuels/Lightning/MI_LightningGun",
+  "parent": "/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS",
+  "parentClass": "/Script/Engine.MaterialInstanceConstant",
+  "scalars": {
+    "RoughnessFactor": 1.0,
+    "MetallicFactor": 1.0,
+    "EmissiveStrength": 5.0
+  },
+  "vectors": {
+    "BaseColorFactor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "EmissiveFactor": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "textures": {
+    "BaseColorTexture": "/TFDuels/Lightning/T_LightningGun_Colour.T_LightningGun_Colour",
+    "MetallicRoughnessTexture": "/TFDuels/Lightning/T_LightningGun_Surface.T_LightningGun_Surface",
+    "EmissiveTexture": "/TFDuels/Lightning/T_LightningGun_Light.T_LightningGun_Light"
+  }
+}

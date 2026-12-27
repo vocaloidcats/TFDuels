@@ -1,0 +1,13 @@
+{
+  "kind": "staticMesh",
+  "package": "/TFDuels/Lightning/SM_LightningBeam",
+  "source": "SM_LightningBeam.glb",
+  "scale": 100.0,
+  "collision": "none",
+  "materials": [
+    {
+      "$object": "/TFDuels/Lightning/M_LightningBeam.M_LightningBeam",
+      "class": "/Script/Engine.Material"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_Skin_LightningGun",
+  "class": "/Script/Angelscript.WeaponSkinDataAsset",
+  "properties": {
+    "WeaponVisual": "/TFDuels/Lightning/DA_LightningGun_Visuals.DA_LightningGun_Visuals",
+    "PersistenceDataAsset": {
+      "$object": "/TFDuels/Lightning/DA_Persistence_Skin_LightningGun.DA_Persistence_Skin_LightningGun",
+      "class": "/Script/Angelscript.PersistenceDataAsset"
+    },
+    "DevelopmentAvailability": "UserFacing",
+    "Rarity": "Legendary",
+    "BelongsToItem": "/TFDuels/Lightning/DA_Item_LightningGun.DA_Item_LightningGun",
+    "FrontendSortPriority": 0,
+    "Tags": [
+      "Online.Season.1"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "dataAsset",
+  "package": "/TFDuels/Lightning/DA_DamageFalloff_LightningGun",
+  "class": "/Script/Angelscript.WeaponDamageFalloffDataAsset",
+  "properties": {
+    "RemapDistanceRange": {
+      "X": 100.0,
+      "Y": 2500.0
+    },
+    "MinMaxMultiplierOverDistance": {
+      "X": 1.0,
+      "Y": 1.0
+    }
+  }
+}

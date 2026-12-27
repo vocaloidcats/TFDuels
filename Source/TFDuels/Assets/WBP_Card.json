@@ -1,0 +1,217 @@
+{
+ "kind": "widget",
+ "package": "/TFDuels/WBP_Card",
+ "parentClass": "/Script/Angelscript.TFDuelsWidget",
+ "root": {
+  "name": "RootCanvas",
+  "class": "/Script/UMG.CanvasPanel",
+  "children": [
+   {
+    "name": "CardSize",
+    "class": "/Script/UMG.SizeBox",
+    "slot": {
+     "properties": {
+      "bAutoSize": true,
+      "LayoutData": {
+       "Offsets": {
+        "Left": 0,
+        "Top": -20,
+        "Right": 0,
+        "Bottom": 0
+       },
+       "Anchors": {
+        "Minimum": {
+         "X": 0.5,
+         "Y": 1
+        },
+        "Maximum": {
+         "X": 0.5,
+         "Y": 1
+        }
+       },
+       "Alignment": {
+        "X": 0.5,
+        "Y": 1
+       }
+      }
+     }
+    },
+    "properties": {
+     "WidthOverride": 380,
+     "bOverride_WidthOverride": true
+    },
+    "children": [
+     {
+      "name": "Card",
+      "class": "/Script/UMG.Overlay",
+      "children": [
+       {
+        "name": "CardBack",
+        "class": "/Script/Angelscript.EmbarkImageWidget",
+        "slot": {
+         "properties": {
+          "HorizontalAlignment": "HAlign_Fill",
+          "VerticalAlignment": "VAlign_Fill"
+         }
+        }
+       },
+       {
+        "name": "CardList",
+        "class": "/Script/UMG.VerticalBox",
+        "children": [
+         {
+          "name": "CardLine",
+          "class": "/Script/UMG.HorizontalBox",
+          "children": [
+           {
+            "name": "CardKeyBox",
+            "class": "/Script/UMG.Overlay",
+            "slot": {
+             "properties": {
+              "Size": {
+               "SizeRule": "Automatic",
+               "Value": 1
+              },
+              "Padding": {
+               "Left": 0,
+               "Top": 0,
+               "Right": 0,
+               "Bottom": 0
+              },
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Fill"
+             }
+            },
+            "children": [
+             {
+              "name": "CardKeyBoxBack",
+              "class": "/Script/Angelscript.EmbarkImageWidget",
+              "slot": {
+               "properties": {
+                "HorizontalAlignment": "HAlign_Fill",
+                "VerticalAlignment": "VAlign_Fill"
+               }
+              }
+             },
+             {
+              "name": "CardKey",
+              "class": "/Script/Angelscript.EmbarkTextBlock",
+              "properties": {
+               "Text": {
+                "$text": ""
+               },
+               "TextJustification": "Center",
+               "TextOverflowPolicy": "Ellipsis"
+              },
+              "slot": {
+               "properties": {
+                "Padding": {
+                 "Left": 18,
+                 "Top": 18,
+                 "Right": 18,
+                 "Bottom": 18
+                },
+                "HorizontalAlignment": "HAlign_Fill",
+                "VerticalAlignment": "VAlign_Center"
+               }
+              }
+             }
+            ]
+           },
+           {
+            "name": "CardWords",
+            "class": "/Script/UMG.VerticalBox",
+            "slot": {
+             "properties": {
+              "Size": {
+               "SizeRule": "Fill",
+               "Value": 1
+              },
+              "Padding": {
+               "Left": 16,
+               "Top": 14,
+               "Right": 20,
+               "Bottom": 14
+              },
+              "HorizontalAlignment": "HAlign_Fill",
+              "VerticalAlignment": "VAlign_Center"
+             }
+            },
+            "children": [
+             {
+              "name": "CardTitle",
+              "class": "/Script/Angelscript.EmbarkTextBlock",
+              "properties": {
+               "Text": {
+                "$text": ""
+               },
+               "TextJustification": "Left",
+               "TextOverflowPolicy": "Ellipsis"
+              }
+             },
+             {
+              "name": "CardName",
+              "class": "/Script/Angelscript.EmbarkTextBlock",
+              "slot": {
+               "properties": {
+                "Padding": {
+                 "Left": 0,
+                 "Top": 9,
+                 "Right": 0,
+                 "Bottom": 0
+                }
+               }
+              },
+              "properties": {
+               "Text": {
+                "$text": ""
+               },
+               "TextJustification": "Left",
+               "TextOverflowPolicy": "Ellipsis"
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "CardBarSize",
+          "class": "/Script/UMG.SizeBox",
+          "properties": {
+           "HeightOverride": 3,
+           "bOverride_HeightOverride": true
+          },
+          "children": [
+           {
+            "name": "CardBar",
+            "class": "/Script/Angelscript.EmbarkImageWidget",
+            "properties": {
+             "RenderTransformPivot": {
+              "X": 0,
+              "Y": 0.5
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "slot": {
+         "properties": {
+          "Padding": {
+           "Left": 0,
+           "Top": 0,
+           "Right": 0,
+           "Bottom": 0
+          },
+          "HorizontalAlignment": "HAlign_Fill",
+          "VerticalAlignment": "VAlign_Center"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
