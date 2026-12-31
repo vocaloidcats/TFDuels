@@ -1,4 +1,4 @@
-# TFDuels 1.17.4
+# TFDuels 1.17.5
 
 Vampire 1v1 duels for Project Rediscovered 1.6.6 (`discovery-12.01-1439418`).
 
@@ -151,6 +151,12 @@ section 3. Players never need TFDuelsSights.
 
 **Hit registration** is a little more forgiving than usual: when your screen and the server disagree
 slightly about a hit on a player, the server more often accepts what you saw.
+
+**Walking while aiming** works as in the real game. Rediscovered 1.6.6 does not slow you down while
+you aim with most of the guns: the server never learns that you are aiming. TFDuels fixes that, so
+every gun with an aim button walks at the speed of its class: Light 2.5 m/s, Medium 2.0 m/s, Heavy
+1.8 m/s and 1.38 m/s with the M134. The Heavy values are those of the real game since update 12.7.0;
+Rediscovered still has 1.5 m/s. Only this mode changes; other modes stay as they are.
 
 ## 7. Keys
 
@@ -328,7 +334,7 @@ without it.
 
 The server log is `Discovery\Binaries\Win64\rd-server.log`. Near the top it should say:
 
-    mounted TFDuels 1.17.4 (sandboxed)
+    mounted TFDuels 1.17.5 (sandboxed)
     mounted TFDuelsSights 1.1.1 (trusted-unsigned)
 
 A warning about "trusting unsigned capabilities.json" is normal. When a player gets a gun there is a

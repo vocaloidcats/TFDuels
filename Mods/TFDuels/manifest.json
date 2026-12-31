@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "TFDuels",
-  "version": "1.17.4",
+  "version": "1.17.5",
   "description": "Vampire duel ladder: 1v1 on 12 floating arenas. Damage you deal heals you.",
   "target": "discovery-12.01-1439418",
   "mounts": [
@@ -349,6 +349,7 @@
     }
   ],
   "scripts": [
+    "Script/TFDuelsAim.as",
     "Script/TFDuelsBars.as",
     "Script/TFDuelsBotAim.as",
     "Script/TFDuelsCore.as",
@@ -396,6 +397,11 @@
       "path": "Content/Paks/TFDuels_P.utoc",
       "bytes": 7456,
       "sha256": "0e12e1d27a9b114099c22be89996096822502f9f25e03b41136d1fb19affda55"
+    },
+    {
+      "path": "Script/TFDuelsAim.as",
+      "bytes": 3021,
+      "sha256": "49c60aa356c62a54d8b61e781cf227c09131027dc620684581b04278c9c12610"
     },
     {
       "path": "Script/TFDuelsBars.as",

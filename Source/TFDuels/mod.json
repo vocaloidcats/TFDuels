@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "TFDuels",
-  "version": "1.17.4",
+  "version": "1.17.5",
   "description": "Vampire duel ladder: 1v1 on 12 floating arenas. Damage you deal heals you.",
   "target": "discovery-12.01-1439418",
   "side": "both",
